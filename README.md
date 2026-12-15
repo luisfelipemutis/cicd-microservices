@@ -401,3 +401,5 @@ Este proyecto utiliza dos servicios Python sencillos para mostrar cómo funciona
 La **API** proporciona una interfaz web y un endpoint de salud. El **worker** demuestra un proceso continuo que puede ejecutar tareas en segundo plano. Los **Dockerfiles** permiten empaquetar los servicios y los **manifiestos YAML** describen cómo ejecutarlos en Kubernetes con réplicas, probes, servicios y acceso a imágenes privadas.
 
 En conjunto, representa una base práctica para estudiar la relación entre desarrollo, contenedores, orquestación y automatización CI/CD.
+
+Se deshabilita CI/CD en git hub.
